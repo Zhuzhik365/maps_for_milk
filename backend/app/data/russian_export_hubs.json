@@ -1,0 +1,42 @@
+[
+  {
+    "id": "novorossiysk",
+    "name": "Новороссийск",
+    "country_code": "RU",
+    "lat": 44.7239,
+    "lon": 37.7689,
+    "locode": "RUNVS"
+  },
+  {
+    "id": "taman",
+    "name": "Тамань",
+    "country_code": "RU",
+    "lat": 45.2181,
+    "lon": 36.7166,
+    "locode": "RUTMN"
+  },
+  {
+    "id": "azov",
+    "name": "Азов",
+    "country_code": "RU",
+    "lat": 47.1124,
+    "lon": 39.4236,
+    "locode": "RUAZO"
+  },
+  {
+    "id": "spb",
+    "name": "Санкт-Петербург",
+    "country_code": "RU",
+    "lat": 59.9311,
+    "lon": 30.3609,
+    "locode": "RULED"
+  },
+  {
+    "id": "vladivostok",
+    "name": "Владивосток",
+    "country_code": "RU",
+    "lat": 43.1155,
+    "lon": 131.8855,
+    "locode": "RUVVO"
+  }
+]
